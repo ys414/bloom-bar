@@ -1,0 +1,45 @@
+# Tests
+
+## Test 1 - Bloom Bar page and primary call to action load [sanity]
+Viewport: desktop (1280x800)
+Description: Verifies the public page loads with its branding, hero image, and booking action.
+
+Steps:
+1. Navigate to the app
+2. Wait for the page to fully load
+3. Confirm the hero heading and "Book your Bloom Bar" button are visible
+
+Expected: The Bloom Bar landing page is visible with the full-color event photo and booking button.
+
+## Test 2 - Package choice carries into the inquiry form
+Viewport: desktop (1280x800)
+Description: Verifies selecting a package preselects it in the inquiry form.
+
+Steps:
+1. Navigate to the app
+2. Click "Select Luxe"
+3. Inspect the "Preferred package" field
+
+Expected: "Luxe Bloom Package" is selected in the inquiry form.
+
+## Test 3 - Required inquiry fields prevent an empty submission
+Viewport: desktop (1280x800)
+Description: Verifies the form requires a name and valid email before showing confirmation.
+
+Steps:
+1. Navigate to the inquiry form
+2. Leave the name and email fields empty
+3. Click "Send inquiry"
+
+Expected: Browser validation identifies a required field and no success confirmation appears.
+
+## Test 4 - Mobile navigation opens
+Viewport: mobile (375x667)
+Description: Verifies visitors can access navigation links on a small screen.
+
+Steps:
+1. Navigate to the app
+2. Tap the menu button
+3. Inspect the expanded navigation
+
+Expected: Experience, Packages, Inquire, and Shop florals links are visible.
